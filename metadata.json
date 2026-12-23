@@ -1,0 +1,6 @@
+{
+  "name": "FilAtelier — Embroidery Converter & Catalog",
+  "description": "Browser-based machine embroidery file converter (PES, DST, JEF, EXP, VP3, PEC, XXX), live stitch simulator, batch ZIP export, and curated design storefront in English, French, and Arabic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
